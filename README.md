@@ -13,7 +13,7 @@ Replace the i3 config file with mine:
 
 STEP 2:
 Move i3wp.sh and wpcp (short for wallpapers copies) into ~/Pictures:
-    $ cp ~/i3config-more/wpcp ~/Pictures
+    $ cp -r ~/i3config-more/wpcp ~/Pictures
     $ cp ~/i3config-more/i3wp.sh ~/Pictures
 
 STEP 3:
